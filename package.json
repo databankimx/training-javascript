@@ -21,7 +21,7 @@
     "markdown-it-texmath": "^1.0.0"
   },
   "devDependencies": {
-    "electron": "45.5.0",
+    "electron": "45.6.1",
     "typescript": "^7.0.2"
   }
 }
